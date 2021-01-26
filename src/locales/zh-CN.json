@@ -1,0 +1,26 @@
+{
+  "app": {
+    "title": "捐赠"
+  },
+  "donation": {
+    "title": "捐赠支持",
+    "description": "您的慷慨捐赠将帮助我持续改进产品，为更多用户提供价值。感谢您的支持！",
+    "wechat": "微信",
+    "alipay": "支付宝",
+    "paypal": "PayPal",
+    "crypto": "加密货币",
+    "btc": "比特币 (BTC)",
+    "eth": "以太坊 (ETH)",
+    "bnb": "币安币 (BNB)",
+    "usdt": "泰达币 (USDT)",
+    "doge": "狗狗币 (DOGE)",
+    "contact": "如有任何问题，请联系："
+  },
+  "warn": {
+    "btc": "仅向该地址发送 Bitcoin 网络资产。其它资产将永远丢失。",
+    "eth": "仅向该地址发送 Ethereum 网络资产。其它资产将永远丢失。",
+    "bnb": "仅向该地址发送 BNB Smart Chain 网络资产。其它资产将永远丢失。",
+    "doge": "仅向该地址发送 BNB Smart Chain 网络资产。其它资产将永远丢失。",
+    "usdt": "仅向该地址发送 BNB Smart Chain 网络资产。其它资产将永远丢失。"
+  }
+}

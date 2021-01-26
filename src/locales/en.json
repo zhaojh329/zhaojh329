@@ -1,0 +1,29 @@
+{
+  "app": {
+    "title": "Donation"
+  },
+  "donation": {
+    "title": "Donation",
+    "description": "Your generous donation will help me continuously improve my products, providing value to more users. Thank you for your support!",
+    "wechat": "WeChat",
+    "alipay": "Alipay",
+    "paypal": "PayPal",
+    "crypto": "Cryptocurrency",
+    "btc": "Bitcoin (BTC)",
+    "eth": "Ethereum (ETH)",
+    "bnb": "BNB",
+    "usdt": "USDT",
+    "doge": "Dogecoin (DOGE)",
+    "copy": "Copy Address",
+    "copied": "Copied!",
+    "paypalButton": "Donate via PayPal",
+    "contact": "For any questions, please contact:"
+  },
+    "warn": {
+    "btc": "Only send Bitcoin network assets to this address. Other assets will be lost forever.",
+    "eth": "Only send Ethereum network assets to this address. Other assets will be lost forever.",
+    "bnb": "Only send BNB Smart Chain network assets to this address. Other assets will be lost forever.",
+    "doge": "Only send BNB Smart Chain network assets to this address. Other assets will be lost forever.",
+    "usdt": "Only send BNB Smart Chain network assets to this address. Other assets will be lost forever."
+  }
+}
